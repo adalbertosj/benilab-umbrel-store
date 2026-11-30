@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-ocram
 category: files
 name: Ocram
-version: "3.2.6"
+version: "3.2.7"
 tagline: Captura de imagens médicas, pacientes, exames e laudos
 description: >-
   O Ocram roda no seu Umbrel: nenhum dado de paciente sai da sua rede.
@@ -22,7 +22,7 @@ description: >-
   No primeiro acesso, crie o usuário Administrador. A câmera do aparelho, no navegador, só funciona
   em HTTPS; os apps nativos não têm essa limitação.
 releaseNotes: >-
-  Laudo em duas abas: "Modelos" (como antes) e "Em branco", uma folha em branco com editor de texto (fonte, tamanho, negrito, itálico, sublinhado, sombra, cores, realce, alinhamento, entrelinhas, recuos, listas, colunas) e opção de usar o cabeçalho configurado ou deixar a área em branco. Um laudo por modelos pode ser refeito em branco e vice-versa.
+  Comandos de voz na captura (programas de computador e apps do iPhone, iPad e Android): diga "Foto", "Gravar vídeo" ou "Parar a gravação de vídeo". A foto sai do instante em que a palavra começou, sem o atraso do reconhecimento. Microfone selecionável (do aparelho, AirPods ou microfone dedicado) com compensação de atraso e teste, em Configurações. Reconhecimento no próprio aparelho, sem internet. Laudo "Em branco" também gravado como texto simples, para aparecer no Ocram clássico.
 developer: Adalberto
 website: https://github.com/adalbertosj/ocram
 submitter: Adalberto
