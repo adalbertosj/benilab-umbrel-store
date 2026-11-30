@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-ocram
 category: files
 name: Ocram
-version: "3.2.8"
+version: "3.2.9"
 tagline: Captura de imagens médicas, pacientes, exames e laudos
 description: >-
   O Ocram roda no seu Umbrel: nenhum dado de paciente sai da sua rede.
@@ -22,7 +22,7 @@ description: >-
   No primeiro acesso, crie o usuário Administrador. A câmera do aparelho, no navegador, só funciona
   em HTTPS; os apps nativos não têm essa limitação.
 releaseNotes: >-
-  Atualização automática: os programas de computador (Mac, Windows e Linux) procuram versão nova a cada 30 minutos e se atualizam sozinhos, sempre com o Ocram fechado (nunca no meio de um exame). O app Android baixa a versão nova sozinho e se instala fora do horário de uso; iPhone e iPad passam a atualizar pelo TestFlight.
+  Comandos de voz mais confiáveis com fones Bluetooth (AirPods): quando o fone muda de modo e o microfone para de mandar som, o Ocram reabre o microfone sozinho e continua ouvindo. "Foto" dito sozinho com fone Bluetooth deixou de ser confundido com palavra no meio de uma frase.
 developer: Adalberto
 website: https://github.com/adalbertosj/ocram
 submitter: Adalberto
