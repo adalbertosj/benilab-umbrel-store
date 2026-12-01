@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-ocram
 category: files
 name: Ocram
-version: "3.2.9"
+version: "3.2.10"
 tagline: Captura de imagens médicas, pacientes, exames e laudos
 description: >-
   O Ocram roda no seu Umbrel: nenhum dado de paciente sai da sua rede.
@@ -22,7 +22,7 @@ description: >-
   No primeiro acesso, crie o usuário Administrador. A câmera do aparelho, no navegador, só funciona
   em HTTPS; os apps nativos não têm essa limitação.
 releaseNotes: >-
-  Comandos de voz mais confiáveis com fones Bluetooth (AirPods): quando o fone muda de modo e o microfone para de mandar som, o Ocram reabre o microfone sozinho e continua ouvindo. "Foto" dito sozinho com fone Bluetooth deixou de ser confundido com palavra no meio de uma frase.
+  Excluir exame: o administrador (e o modo "Neste aparelho" do iPhone, iPad e Android) pode apagar um exame inteiro, com as fotos, os vídeos e o laudo, pelo botão "Excluir exame" no alto da tela do exame. O botão de baixo passou a se chamar "Excluir foto" ou "Excluir vídeo".
 developer: Adalberto
 website: https://github.com/adalbertosj/ocram
 submitter: Adalberto

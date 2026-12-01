@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/adalbertosj/ocram:3.2.9
+    image: ghcr.io/adalbertosj/ocram:3.2.10
     restart: on-failure
     stop_grace_period: 15s
     healthcheck:
