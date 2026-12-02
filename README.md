@@ -20,6 +20,7 @@ https://github.com/adalbertosj/benilab-umbrel-store
 | **EndoScope Ponte** | Leva a placa de captura de outro servidor (perto da torre de endoscopia) para o EndoScope |
 | **Calivix** | Ajuste fino para TVs Android/Google TV: limpeza, tela inicial limpa e perfis das TVs |
 | **Orbe** | Acervo dos vídeos de procedimentos, com laudos, marcadores e busca — tudo no seu Umbrel |
+| **Calivix Play** | Seus vídeos do Umbrel em streaming para a box do carro e os apps, com categorias, legendas e o modo Moldura |
 
 ## Adicionar um app novo
 
