@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-ocram
 category: files
 name: Ocram
-version: "3.2.12"
+version: "3.2.13"
 tagline: Captura de imagens médicas, pacientes, exames e laudos
 description: >-
   O Ocram roda no seu Umbrel: nenhum dado de paciente sai da sua rede.
@@ -22,7 +22,7 @@ description: >-
   No primeiro acesso, crie o usuário Administrador. A câmera do aparelho, no navegador, só funciona
   em HTTPS; os apps nativos não têm essa limitação.
 releaseNotes: >-
-  Comandos de voz no iPhone e no iPad: corrigida a mensagem de que faltava um plugin. O reconhecimento é o da própria Apple, com o microfone do aparelho ou com AirPods.
+  Comandos de voz no computador: com microfone de lapela, o reconhecimento não para mais com o tempo, e a conversa e os aparelhos da sala não fazem mais um "Foto" dito sozinho parecer "no meio de uma frase".
 developer: Adalberto
 website: https://github.com/adalbertosj/ocram
 submitter: Adalberto
