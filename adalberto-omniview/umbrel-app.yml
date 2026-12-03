@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.28"
+version: "1.5.29"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  A webcam de um Mac ou PC usada como câmera volta a funcionar sozinha quando é desligada e religada, mesmo em outra porta USB, e o app do computador volta a abrir com o computador mesmo se for movido de pasta.
+  Aviso no celular quando o disco de gravação é desligado e quando volta, e um botão em Ajustes › Armazenamento para levar de volta a ele o que foi gravado no disco do servidor nesse tempo. A limpeza automática volta a funcionar com o disco de gravação desligado, e a miniatura de uma câmera que estava fora volta sozinha no Ao vivo.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
