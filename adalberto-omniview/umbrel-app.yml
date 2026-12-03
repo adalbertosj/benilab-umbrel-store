@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.30"
+version: "1.5.31"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  A limpeza automática faz pausas enquanto apaga muitas gravações de uma vez (por exemplo, depois de dias com o disco de gravação desligado), e o aplicativo continua respondendo durante ela.
+  No Mac, o app que transmite webcams fica só na barra de menus: Cmd+Q fecha a janela sem parar a transmissão, e um clique no ícone pausa ou retoma as webcams. Depois de atualizado, o app volta a abrir sozinho, sem janela.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
