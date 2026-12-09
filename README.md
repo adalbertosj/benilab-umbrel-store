@@ -21,6 +21,7 @@ https://github.com/adalbertosj/benilab-umbrel-store
 | **Calivix (antigo)** | Versão até a 1.0.14, só das TVs. Desde a 2.0.0 as TVs ficam no app Calivix abaixo |
 | **Orbe** | Acervo dos vídeos de procedimentos, com laudos, marcadores e busca — tudo no seu Umbrel |
 | **Calivix** | Seus vídeos e o Ao vivo para a box do carro e os apps, mais o ajuste fino das TVs Android/Google TV e o controle remoto |
+| **Feixe** | Controles por infravermelho (Broadlink) sem nuvem: ar-condicionado, ventilador, som, projetor… pelo celular, tablet e computador |
 
 ## Adicionar um app novo
 

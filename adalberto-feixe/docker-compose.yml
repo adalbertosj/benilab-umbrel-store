@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: adalberto-feixe_server_1
+      APP_PORT: 8807
+      # O Feixe tem senha própria (os apps falam com a API direto, pela porta 8807).
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/adalbertosj/feixe-server:0.1.0
+    restart: on-failure
+    stop_grace_period: 5s
+    environment:
+      DATA_DIR: /data
+      TZ: America/Sao_Paulo
+      # Redes de casa onde procurar os emissores (dentro do contêiner o servidor não vê a rede de casa sozinho).
+      # Os emissores cadastrados entram na busca automaticamente, mesmo que mudem de IP.
+      REDES: "192.168.0"
+    ports:
+      # Porta direta para os apps (rede de casa e Tailnet), sem o proxy do Umbrel: resposta mais rápida.
+      - 8807:8807
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
