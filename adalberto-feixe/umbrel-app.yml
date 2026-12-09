@@ -2,26 +2,26 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.0"
-tagline: Controles por infravermelho (Broadlink) sem nuvem, para todos os seus aparelhos
+version: "0.1.1"
+tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
-  O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (Broadlink RM Mini 3, RM4 Mini, RM4 Pro…)
+  O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
   e transforma o celular, o tablet e o computador em controle remoto do ar-condicionado, do ventilador, do som,
   do projetor e de qualquer aparelho com controle infravermelho.
 
 
-  - Sem a nuvem do fabricante: o servidor fala direto com o Broadlink na rede de casa
+  - Sem a nuvem do fabricante: o servidor fala direto com os emissores na rede de casa
 
   - Conjuntos prontos de botões por tipo de aparelho e controles personalizados
 
   - Cada tecla é ensinada uma vez com o controle original e vale em todos os seus aparelhos
 
-  - Apps para iPhone, iPad, Android, Mac e Windows: em casa falam direto com o Broadlink; fora, pelo servidor
+  - Apps para iPhone, iPad, Android, Mac e Windows: em casa falam direto com o emissor; fora, pelo servidor
   (Tailnet)
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Primeira versão.
+  Textos e orientações mais genéricos, para emissores de infravermelho de qualquer marca (não só Broadlink).
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
