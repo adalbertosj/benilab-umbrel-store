@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/adalbertosj/feixe-server:0.1.1
+    image: ghcr.io/adalbertosj/feixe-server:0.1.2
     restart: on-failure
     stop_grace_period: 5s
     environment:
