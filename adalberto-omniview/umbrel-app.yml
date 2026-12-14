@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.33"
+version: "1.5.34"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  Novo app OmniView Íris: a IA (detecção e reconhecimento facial) pode rodar em outro Umbrel, pareado por código em Ajustes › OmniView Íris. Sem a Íris, tudo continua como antes.
+  Em servidores com placa de vídeo Intel (Quick Sync) ou AMD, as webcams USB e as miniaturas geradas passam a ser convertidas pela placa, quase sem usar o processador. Trocar a fonte de uma câmera não deixa mais a fonte antiga aberta. Webcams com H.264 próprio, como a Logitech C920, gravam com a duração certa.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto

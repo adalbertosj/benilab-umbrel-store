@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.33"
+version: "1.5.34"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Novo app OmniView Íris: a IA (detecção e reconhecimento facial) pode rodar em outro Umbrel, pareado por código em Ajustes › OmniView Íris. Sem a Íris, tudo continua como antes.
+  Em servidores com placa de vídeo Intel (Quick Sync) ou AMD, as webcams USB e as miniaturas geradas passam a ser convertidas pela placa, quase sem usar o processador. Trocar a fonte de uma câmera não deixa mais a fonte antiga aberta. Webcams com H.264 próprio, como a Logitech C920, gravam com a duração certa.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
