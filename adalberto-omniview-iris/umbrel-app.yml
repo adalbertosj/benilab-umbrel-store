@@ -1,0 +1,30 @@
+manifestVersion: 1
+id: adalberto-omniview-iris
+category: automation
+name: OmniView Íris
+version: "1.5.33"
+tagline: A inteligência artificial do OmniView em outro servidor
+description: >-
+  Rode a IA do OmniView (pessoas, veículos, animais, sabotagem e reconhecimento facial) em um
+  Umbrel mais potente, enquanto as câmeras e as gravações continuam no servidor do OmniView.
+
+
+  Para ligar: no OmniView, abra Ajustes › OmniView Íris e gere um código de pareamento. Ao abrir
+  este app, informe o endereço do OmniView e o código. A IA do servidor do OmniView para sozinha
+  e a Íris passa a analisar as câmeras; pessoas e rostos já cadastrados continuam valendo.
+
+
+  Tudo roda localmente: nenhuma imagem sai da sua rede.
+releaseNotes: >-
+  Primeira versão.
+developer: Adalberto
+website: https://github.com/adalbertosj/omniview
+submitter: Adalberto
+submission: https://github.com/adalbertosj/omniview
+repo: https://github.com/adalbertosj/omniview
+support: https://github.com/adalbertosj/omniview/issues
+icon: https://raw.githubusercontent.com/adalbertosj/benilab-umbrel-store/main/adalberto-omniview-iris/icon.png
+port: 8793
+gallery: []
+path: ""
+dependencies: []
