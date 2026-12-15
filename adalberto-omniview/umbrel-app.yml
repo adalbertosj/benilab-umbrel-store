@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.40"
+version: "1.5.41"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  O OmniView Elo que já estava conectado pelo app do Tailscale passa sozinho para o Tailscale embutido, sem a pessoa fazer nada. Ajustes › OmniView Elo explica como acrescentar a etiqueta à regra do Tailscale sem apagar o resto.
+  Corrige a tela preta ao abrir o OmniView Elo no iPhone e no iPad (versões 1.5.39 e 1.5.40).
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
