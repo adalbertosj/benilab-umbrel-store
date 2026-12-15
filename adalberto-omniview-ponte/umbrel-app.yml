@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.37"
+version: "1.5.38"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Webcams dos computadores com o app OmniView: ao conectar uma webcam nova, o OmniView avisa e pergunta se você quer usá-la; quando uma webcam já cadastrada é reconectada, ela volta sozinha e você é avisado. A OmniView Íris passa a seguir sozinha a mudança de endereço do servidor.
+  Os apps passam a reler a cada 10 minutos o anúncio de mudança de servidor (antes só ao abrir), para seguirem a mudança mesmo quando ficam abertos por dias.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
