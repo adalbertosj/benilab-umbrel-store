@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-iris
 category: automation
 name: OmniView Íris
-version: "1.5.38"
+version: "1.5.39"
 tagline: A inteligência artificial do OmniView em outro servidor
 description: >-
   Rode a IA do OmniView (pessoas, veículos, animais, sabotagem e reconhecimento facial) em um
@@ -16,7 +16,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  Os apps passam a reler a cada 10 minutos o anúncio de mudança de servidor (antes só ao abrir), para seguirem a mudança mesmo quando ficam abertos por dias.
+  O OmniView Elo no iPhone, iPad e Android passa a ter o Tailscale embutido: com o cliente OAuth do Tailscale configurado em Ajustes › OmniView Elo, cada convite leva uma chave de uso único e a pessoa só cola o convite no app, sem instalar o Tailscale, com acesso apenas ao OmniView.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
