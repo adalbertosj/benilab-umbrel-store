@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_WHITELIST: "/api/*"
 
   iris:
-    image: ghcr.io/adalbertosj/omniview-ai:1.5.39
+    image: ghcr.io/adalbertosj/omniview-ai:1.5.40
     restart: on-failure
     environment:
       IRIS: "1"
