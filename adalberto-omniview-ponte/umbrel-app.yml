@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.43"
+version: "1.5.44"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Corrige trechos gravados que não tocavam ("Não foi possível reproduzir este trecho") quando a câmera manda o relógio do vídeo errado: a gravação percebe na hora, passa a usar a hora do servidor e recupera os trechos já gravados assim.
+  A câmera com o relógio do vídeo quebrado volta a gravar trechos que tocam: a gravação confere a faixa de vídeo (a 1.5.43 olhava a duração do arquivo, que o áudio enganava), reinicia na hora e refaz quadro a quadro os trechos estragados, inclusive os já gravados.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
