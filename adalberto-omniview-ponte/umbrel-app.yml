@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.46"
+version: "1.5.47"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Nova opção em Ajustes › Armazenamento: comprimir as webcams USB em H.265 pela aceleração de vídeo do servidor (Intel Quick Sync ou placa AMD). Mesma imagem, cerca de metade do espaço. Só aparece disponível nos servidores que comprimem H.265; os demais continuam em H.264.
+  Compressão de vídeo em Ajustes › Armazenamento: escolha onde comprimir as webcams da OmniView Ponte (no servidor da Ponte ou neste servidor, pelo processador ou pela aceleração de vídeo). As opções só ficam disponíveis quando o servidor tem o recurso. O motor de vídeo passa a trazer também o driver das placas AMD, além do Intel Quick Sync.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
