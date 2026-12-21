@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.6"
+version: "0.1.7"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Botões a mais no controle de cada aparelho (“＋ Botões”): atalhos com vários comandos, como os de canal, teclas novas e uma figura opcional por cima de qualquer botão (o logo do canal, por exemplo). A figura também vale nos botões dos super controles.
+  Meus botões do controle agora são ícones como os do iPhone, com o nome embaixo: a figura preenche o ícone (ou fica inteira sobre a cor), ou a cor com o símbolo ou as iniciais do nome, com prévia ao editar e posição escolhida. Muito mais cores (e qualquer outra), também nos super controles.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
