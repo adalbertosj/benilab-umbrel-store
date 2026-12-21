@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.10"
+version: "0.1.11"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Meus botões: a figura de um ícone agora se ajusta à mão, como a foto de perfil — arraste para posicionar e aproxime ou afaste até encaixar como quiser (a cor do ícone aparece em volta). “Ajustar…” reabre no mesmo ponto, sem perder qualidade.
+  TV LG: os códigos prontos da LG (o Magic Remote quase não manda infravermelho) — uma TV LG nova já vem com as teclas funcionando, e “Usar os códigos da LG” completa as que faltam. No controle, o modo Editar troca o nome de um botão ou põe um ícone no lugar, e esquece uma tecla ensinada. Aparelhos e super controles ganham ícones como os do iPhone (cor, símbolo ou figura), escolhidos ao adicionar.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
