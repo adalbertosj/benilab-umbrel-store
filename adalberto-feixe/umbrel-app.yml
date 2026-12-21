@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.8"
+version: "0.1.9"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Novo emissor: Geonav e outras centrais infravermelho Tuya (app Smart Life), ligadas pela conta Tuya em Emissores; as teclas vão direto pela rede de casa. Novo modelo de controle: TV LG (OLED55CX), com Netflix, Prime Video e “Meus botões”.
+  Geonav (Tuya): o Feixe passa a achar e comandar o emissor Geonav de verdade (ele recusa a consulta de estado e usa o comando de tecla ensinada do jeito antigo). Cada emissor guarda o jeito informado pela conta Tuya.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
