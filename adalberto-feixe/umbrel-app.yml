@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.14"
+version: "0.1.15"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Cômodos (Ajustes › Cômodos): organize emissores, aparelhos e super controles por cômodo; a tela inicial fica separada por cômodo. TVs e TV boxes Android pela rede (sem emissor): procure na rede, pareie uma vez com o código da TV e use. Figuras com ajuste de tamanho e posição também em cômodos, emissores, super controles e na casa. Casas: nome e figura da casa, e outras casas com o próprio servidor. Desenhos no lugar dos emojis nos botões. A importação do Calivix traz as TVs Android e completa os super controles, e não traz de volta o que você apagou.
+  A importação do Calivix fica com o endereço da TV que responde (o Calivix guarda endereços antigos) e atualiza o endereço das TVs que mudaram. A ajuda da conta Tuya mostra o caminho certo no site da Tuya (platform.tuya.com).
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
