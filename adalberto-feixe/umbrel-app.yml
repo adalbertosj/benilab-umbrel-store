@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.15"
+version: "0.1.16"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  A importação do Calivix fica com o endereço da TV que responde (o Calivix guarda endereços antigos) e atualiza o endereço das TVs que mudaram. A ajuda da conta Tuya mostra o caminho certo no site da Tuya (platform.tuya.com).
+  Novo tipo de aparelho: Ar-condicionado Agratto/TCL. O Feixe guarda a configuração do ar e monta a mensagem completa a cada toque, como o controle original: visor com a temperatura, setas de meio grau, modos, velocidade, oscilação, turbo, econômico, dormir, saúde e luz do painel, sem precisar ensinar teclas.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
