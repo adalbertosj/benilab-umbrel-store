@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.17"
+version: "0.1.18"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Novo tipo de aparelho: Ar-condicionado Agratto (Mirage), para os ares Agratto com outro controle. Como o Agratto/TCL, o Feixe guarda a configuração e monta a mensagem completa a cada toque: visor, temperatura de 16 a 32 °C, modos, velocidade, oscilação, turbo, dormir e luz do painel, sem ensinar teclas.
+  Ar da Sala (Agratto Mirage) corrigido: Luz do painel, Oscilar, Turbo e Dormir como no controle, e botão Silencioso. Nos dois ares, só o botão Modo, sem os botões de modo repetidos.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
