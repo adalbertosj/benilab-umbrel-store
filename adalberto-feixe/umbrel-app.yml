@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.23"
+version: "0.1.24"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Super controles e botões extras nos widgets. TVs, receptores e super controles do Calivix sincronizados sozinhos. Uma casa pode juntar vários servidores do Feixe (na Tailnet), com os aparelhos de todos na mesma tela. O balão de avisos agora aparece inteiro no alto da janela.
+  Os widgets e a Central de Controle mostram os aparelhos de todos os servidores da casa. Botões de super controle podem usar aparelhos de servidores diferentes.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
