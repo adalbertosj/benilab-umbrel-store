@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ghcr.io/adalbertosj/feixe-server:0.1.22
+    image: ghcr.io/adalbertosj/feixe-server:0.1.23
     # O Umbrel cria a pasta de dados como root: o servidor roda como root para conseguir gravar nela.
     user: "root"
     restart: on-failure
