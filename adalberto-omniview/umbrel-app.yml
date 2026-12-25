@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.48"
+version: "1.5.49"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  Íris usa muito menos memória: menos linhas de execução em servidores com muitos núcleos, decodificador de vídeo enxuto e só o quadro analisado vira imagem. Mesma análise, mesmos avisos.
+  Wi-Fi das câmeras na aba Aparelho: rede atual, sinal medido pela própria câmera, redes ao alcance e troca de rede nas que permitem (como as Intelbras Mibo).
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto

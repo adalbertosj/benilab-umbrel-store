@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.48"
+version: "1.5.49"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Íris usa muito menos memória: menos linhas de execução em servidores com muitos núcleos, decodificador de vídeo enxuto e só o quadro analisado vira imagem. Mesma análise, mesmos avisos.
+  Wi-Fi das câmeras na aba Aparelho: rede atual, sinal medido pela própria câmera, redes ao alcance e troca de rede nas que permitem (como as Intelbras Mibo).
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
