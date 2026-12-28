@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-iris
 category: automation
 name: OmniView Íris
-version: "1.5.57"
+version: "1.5.58"
 tagline: A inteligência artificial do OmniView em outro servidor
 description: >-
   Rode a IA do OmniView (pessoas, veículos, animais, sabotagem e reconhecimento facial) em um
