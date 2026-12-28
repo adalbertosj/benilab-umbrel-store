@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-iris
 category: automation
 name: OmniView Íris
-version: "1.5.56"
+version: "1.5.57"
 tagline: A inteligência artificial do OmniView em outro servidor
 description: >-
   Rode a IA do OmniView (pessoas, veículos, animais, sabotagem e reconhecimento facial) em um
@@ -16,7 +16,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  OmniView Call: o atraso não cresce mais ao longo da chamada. Se a rede engasgar, imagem e som voltam ao vivo sozinhos em segundos, na TV e no aparelho de quem liga; com a rede fraca, a câmera passa para uma imagem mais leve.
+  OmniView Call no carro: a central Android recebe chamadas, com a voz de quem está no carro captada pelo microfone dela, a música pausada durante a chamada e o vídeo ampliado nas telas extras. A imagem enviada se ajusta sozinha à internet do lugar.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto

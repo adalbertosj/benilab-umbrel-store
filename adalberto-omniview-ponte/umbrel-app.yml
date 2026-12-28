@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.56"
+version: "1.5.57"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  OmniView Call: o atraso não cresce mais ao longo da chamada. Se a rede engasgar, imagem e som voltam ao vivo sozinhos em segundos, na TV e no aparelho de quem liga; com a rede fraca, a câmera passa para uma imagem mais leve.
+  OmniView Call no carro: a central Android recebe chamadas, com a voz de quem está no carro captada pelo microfone dela, a música pausada durante a chamada e o vídeo ampliado nas telas extras. A imagem enviada se ajusta sozinha à internet do lugar.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
