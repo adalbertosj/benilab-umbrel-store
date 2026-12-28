@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-feixe
 category: automation
 name: Feixe
-version: "0.1.26"
+version: "0.1.27"
 tagline: Controles por infravermelho sem nuvem, para todos os seus aparelhos
 description: >-
   O Feixe liga ao seu Umbrel os emissores de infravermelho da casa (como os Broadlink RM Mini 3, RM4 Mini e RM4 Pro)
@@ -21,7 +21,7 @@ description: >-
 
   - Senha própria do Feixe
 releaseNotes: >-
-  Depois de uma queda de energia, o Feixe acha sozinho os emissores e as TVs pela rede, mesmo que o roteador troque os endereços. Os apps refazem a ligação com o servidor e os toques não ficam mais presos em fila.
+  Visual novo, de vidro transparente, com três opções em Ajustes: Aura, Cristal e Contorno. Os botões se iluminam ao toque e os widgets do Mac, do iPhone e do iPad seguem o visual escolhido.
 developer: Adalberto
 website: https://github.com/adalbertosj/feixe
 submitter: Adalberto
