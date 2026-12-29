@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.59"
+version: "1.5.60"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  OmniView Call: em Fontes há "Sem imagem", o microfone do aparelho chamado aparece mesmo com ele desligado e a webcam ligada a ele pode ser vista na chamada. Se a rede do carro cair, microfone e câmera voltam sozinhos.
+  OmniView Call: a imagem não perde mais qualidade ao longo da chamada nem corta quando o Wi-Fi oscila; só cede se a rede for fraca de verdade. Quando a chamada liga a TV, ela volta a desligar no fim, com um aviso de 8 segundos.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
