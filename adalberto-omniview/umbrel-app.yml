@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.64"
+version: "1.5.65"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  OmniView Call: ligando do iPhone ou iPad, o som que você ouve não passa mais por blocos minúsculos, que causavam estalos. E a TV volta a acender se a tela for apagada bem na hora em que a chamada entra.
+  Webcam que vinha de um computador (Mac ou Windows) agora também pode mudar para um servidor com a OmniView Ponte, em Editar câmera › Mudar de servidor, mantendo gravações, eventos e ajustes. Quando quiser, o botão Voltar devolve a câmera ao computador. Se a Ponte já é usada por outra câmera, não precisa digitar a senha de novo.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
