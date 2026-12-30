@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-iris
 category: automation
 name: OmniView Íris
-version: "1.5.66"
+version: "1.5.67"
 tagline: A inteligência artificial do OmniView em outro servidor
 description: >-
   Rode a IA do OmniView (pessoas, veículos, animais, sabotagem e reconhecimento facial) em um
@@ -16,7 +16,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  Webcams ligadas a outro servidor pela OmniView Ponte: corrigida a gravação que saía com o tempo errado depois que a Ponte ou o OmniView reiniciava, principalmente com duas webcams no mesmo servidor.
+  Servidor mais leve ao iniciar: a conferência das gravações antigas agora vai devagar, com prioridade baixa, e continua de onde parou em vez de reler tudo a cada reinício.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
