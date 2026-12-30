@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/adalbertosj/omniview-server:1.5.67
+    image: ghcr.io/adalbertosj/omniview-server:1.5.68
     restart: on-failure
     command: ["node", "src/ponte.js"]
     healthcheck:
@@ -25,7 +25,7 @@ services:
       NOME: ${DEVICE_HOSTNAME}
       AUDIO_CONFIG: /config/omniview-audio.yaml
       DEV_DIR: /host/dev
-      VERSAO: "1.5.67"
+      VERSAO: "1.5.68"
     ports:
       # Microfones e alto-falantes deste servidor para o OmniView principal (com a senha da Ponte)
       - 8792:8080
@@ -38,14 +38,14 @@ services:
   # Câmera FaceTime de MacBook: refaz o driver sozinho depois de atualizações do umbrelOS
   # (em outros computadores fica parado). Entra no sistema do servidor, por isso privileged + pid host.
   facetime:
-    image: ghcr.io/adalbertosj/omniview-server:1.5.67
+    image: ghcr.io/adalbertosj/omniview-server:1.5.68
     restart: on-failure
     privileged: true
     pid: host
     command: ["sh", "src/facetime-guarda.sh"]
 
   go2rtc:
-    image: ghcr.io/adalbertosj/omniview-go2rtc:1.5.67
+    image: ghcr.io/adalbertosj/omniview-go2rtc:1.5.68
     restart: on-failure
     # Acesso às webcams USB e à câmera embutida do notebook (/dev/video*).
     privileged: true
