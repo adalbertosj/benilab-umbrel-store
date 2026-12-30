@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.62"
+version: "1.5.63"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  OmniView Call: ligando do iPhone ou iPad, a voz vai direto para a chamada, para não sair picotada nem trêmula na TV. Nos outros aparelhos, o filtro de eco se desliga sozinho se for pesado demais e estiver prejudicando o som.
+  OmniView Call: a voz e o bipe da chamada deixam de sair picotados em TVs que, como as TCL, puxam o som em blocos grandes. E a TV que a chamada desligou continua recebendo as próximas chamadas, em vez de sair da rede 3 minutos depois.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
