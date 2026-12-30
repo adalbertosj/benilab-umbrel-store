@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.61"
+version: "1.5.62"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  OmniView Call: acabaram as telas pretas rápidas durante a chamada, porque a conexão agora se refaz sem tirar a imagem da tela. Em conexões distantes ou no 4G, o que se perde no caminho é reenviado, e a imagem trava muito menos. Se a conexão cair, a chamada volta sozinha.
+  OmniView Call: ligando do iPhone ou iPad, a voz vai direto para a chamada, para não sair picotada nem trêmula na TV. Nos outros aparelhos, o filtro de eco se desliga sozinho se for pesado demais e estiver prejudicando o som.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
