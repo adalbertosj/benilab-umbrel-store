@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.70"
+version: "1.5.71"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  OmniView Call: som sem estalos para quem liga do iPhone e do iPad; o eco da própria voz agora é retirado pelo servidor. Webcams da OmniView Ponte passam a ser pedidas a 30 quadros por segundo, o que alivia a placa de vídeo.
+  Webcams da OmniView Ponte: a gravação volta a ter 30 quadros por segundo também com pouca luz. O excesso de quadros que algumas mandam com boa luz é descartado por este servidor.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
