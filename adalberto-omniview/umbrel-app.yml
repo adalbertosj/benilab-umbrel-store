@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.71"
+version: "1.5.72"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  Webcams da OmniView Ponte: a gravação volta a ter 30 quadros por segundo também com pouca luz. O excesso de quadros que algumas mandam com boa luz é descartado por este servidor.
+  OmniView Call: fechar a janela ou a aba no meio de uma chamada passa a encerrá-la na hora. Antes, a TV ficava em "Reconectando…" por uns 25 segundos e, nos apps de Mac e Windows, a chamada continuava com a janela fechada.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
