@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview
 category: automation
 name: OmniView
-version: "1.5.75"
+version: "1.5.76"
 tagline: CFTV inteligente com gravação contínua, IA e reconhecimento facial
 description: >-
   OmniView transforma seu Umbrel em uma central de vigilância completa.
@@ -29,7 +29,7 @@ description: >-
 
   Tudo roda localmente: nenhuma imagem sai da sua rede.
 releaseNotes: >-
-  O Dashboard agora é a tela principal e mostra só as câmeras: a barra de ícones saiu de cima delas. Um botão pequeno no alto abre, quando você precisar, os ícones dos grupos, as opções de exibição e as outras telas. OmniView Call pela internet móvel: a chamada começa mais leve, percebe a rede enchendo antes de a imagem travar e guarda uma qualidade para casa e outra para fora.
+  OmniView Call: menos travadas quando a imagem de quem liga se mexe bastante. O servidor deixa de pedir uma imagem completa a cada 2 segundos e só pede quando a TV precisa; fora de casa, a qualidade guarda uma reserva para os momentos de movimento; e, se a TV travar, ela espera um pouco mais por alguns segundos. Dashboard como tela principal, só com as câmeras e um botão discreto para os grupos e opções.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
