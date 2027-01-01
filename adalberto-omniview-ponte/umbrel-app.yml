@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.72"
+version: "1.5.73"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  OmniView Call: fechar a janela ou a aba no meio de uma chamada passa a encerrá-la na hora. Antes, a TV ficava em "Reconectando…" por uns 25 segundos e, nos apps de Mac e Windows, a chamada continuava com a janela fechada.
+  Dashboard e Ao vivo com visual novo: as câmeras agora se escolhem por ícones, numa barra só de botões. Os grupos podem ficar um dentro do outro (Casa, Estúdio, Bambu Lab A1), cada um com ícone e cor à sua escolha entre mais de 140 desenhos; segure um ícone para mudar o nome, o desenho, a cor ou as câmeras dele. Tamanho, separação por grupo e demais opções foram para o botão Exibição. OmniView Call: o vídeo passa a conectar também quando o servidor é aberto pelo nome https do Tailscale; a janela Vincular aparelho foi arrumada; o registro das chamadas mostra as travadas dos dois lados. iPhone: proteção contra a miniatura que aparecia ocupando só um canto do quadro.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
