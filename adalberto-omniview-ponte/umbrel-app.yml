@@ -2,7 +2,7 @@ manifestVersion: 1
 id: adalberto-omniview-ponte
 category: automation
 name: OmniView Ponte
-version: "1.5.77"
+version: "1.5.78"
 tagline: Leva as câmeras deste servidor para o seu OmniView
 description: >-
   Instale a Ponte em cada servidor que tem câmera — webcam USB ou a câmera embutida de um
@@ -17,7 +17,7 @@ description: >-
   Ao abrir este app aparece a página da Ponte com a senha, o endereço deste servidor e as câmeras
   detectadas — é só copiar para o OmniView.
 releaseNotes: >-
-  Webcams em computadores: o cadastro de uma câmera USB agora pode passar para um Mac ou Windows com o OmniView, mantendo gravações, eventos e ajustes, e voltar depois. Corrige a gravação de câmeras transmitidas por computador ou celular, afetada na 1.5.76. OmniView Call: menos travadas quando a imagem de quem liga se mexe bastante.
+  Webcams em computadores: agora dá para escolher o microfone em Câmeras › Áudio. O padrão passa a ser o da própria webcam, e não mais a entrada de som do computador, que fica muda num MacBook com a tampa fechada.
 developer: Adalberto
 website: https://github.com/adalbertosj/omniview
 submitter: Adalberto
